@@ -9,3 +9,14 @@ from main import get_dns_records, get_ip_address, get_whois_info
 BG = "#101522"
 PANEL = "#1b2435"
 ACCENT = "#38bdf8"
+TEXT = "#e5e7eb"
+MUTED = "#94a3b8"
+
+root = tk.Tk()
+root.title("Domain Intelligence | Cybersecurity Tool")
+root.geometry("1050x720")
+root.minsize(850, 600)
+root.configure(bg=BG)
+
+style = ttk.Style()
+style.theme_use("clam")
