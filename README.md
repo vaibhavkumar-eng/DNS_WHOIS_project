@@ -22,3 +22,15 @@ The application provides a graphical user interface and allows users to export c
 - Python
 - Tkinter
 - dnspython
+- python-whois
+- Socket programming
+
+## Installation
+
+1. Clone the repository.
+2. Create a virtual environment:
+
+   python -m venv venv
+
+3. Activate it:
+
