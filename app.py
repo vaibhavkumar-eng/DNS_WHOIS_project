@@ -141,3 +141,14 @@ whois_output.pack(fill="both", expand=True, padx=10, pady=10)
 status_label = tk.Label(
     root,
     text="READY | Enter a domain to begin",
+    font=("Segoe UI", 10),
+    fg=ACCENT,
+    bg=BG
+)
+
+status_label.pack(anchor="w", padx=35, pady=(5, 20))
+
+
+def export_report():
+    dns_data = dns_output.get("1.0", tk.END).strip()
+    whois_data = whois_output.get("1.0", tk.END).strip()
