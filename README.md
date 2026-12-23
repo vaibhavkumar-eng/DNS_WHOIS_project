@@ -58,3 +58,10 @@ DNS_WHOIS_Gathering_Tool/
 
 1. Launch the application.
 2. Enter a domain name.
+3. Click Search Domain.
+4. View DNS and WHOIS information.
+5. Export the results as a text report.
+
+## Disclaimer
+
+This project is developed for educational and authorized cybersecurity research purposes.
