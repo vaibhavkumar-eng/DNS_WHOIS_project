@@ -262,3 +262,14 @@ def display_results(domain):
 
 def start_search():
     domain = domain_entry.get().strip().lower()
+
+    if not domain:
+        messagebox.showwarning(
+            "Missing Domain",
+            "Please enter a domain name."
+        )
+        return
+
+    if " " in domain or "://" in domain or "/" in domain:
+        messagebox.showwarning(
+            "Invalid Input",
