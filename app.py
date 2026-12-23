@@ -42,3 +42,14 @@ style.configure(
 )
 
 style.map(
+    "TNotebook.Tab",
+    background=[("selected", ACCENT)],
+    foreground=[("selected", "#101522")]
+)
+
+header = tk.Frame(root, bg=BG)
+header.pack(fill="x", padx=30, pady=(25, 10))
+
+tk.Label(
+    header,
+    text="DOMAIN INTELLIGENCE",
