@@ -75,3 +75,14 @@ tk.Label(
     font=("Segoe UI", 10, "bold"),
     fg=TEXT,
     bg=PANEL
+).pack(anchor="w")
+
+input_row = tk.Frame(search_frame, bg=PANEL)
+input_row.pack(fill="x", pady=(10, 0))
+
+domain_entry = tk.Entry(
+    input_row,
+    font=("Segoe UI", 14),
+    bg="#263247",
+    fg="white",
+    insertbackground="white",
