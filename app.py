@@ -174,3 +174,14 @@ def export_report():
             file.write("DOMAIN INTELLIGENCE REPORT\n")
             file.write("=" * 50 + "\n")
             file.write(f"Generated: {datetime.now()}\n\n")
+            file.write("DNS INFORMATION\n")
+            file.write("=" * 50 + "\n")
+            file.write(dns_data + "\n\n")
+            file.write("WHOIS INFORMATION\n")
+            file.write("=" * 50 + "\n")
+            file.write(whois_data)
+
+        messagebox.showinfo(
+            "Export Successful",
+            "Your report has been saved successfully!"
+        )
