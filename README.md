@@ -10,3 +10,15 @@ The application provides a graphical user interface and allows users to export c
 ## Features
 
 - DNS record lookup
+- IPv4 address detection
+- IPv6, MX, NS, TXT and CNAME record retrieval
+- WHOIS information gathering
+- Graphical user interface using Tkinter
+- Export results as text reports
+- Background processing using Python threading
+
+## Technologies Used
+
+- Python
+- Tkinter
+- dnspython
