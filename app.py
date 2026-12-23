@@ -251,3 +251,14 @@ def display_results(domain):
                 text="ERROR | Search failed",
                 fg="#f87171"
             )
+
+            search_button.config(
+                state="normal",
+                text="SEARCH DOMAIN"
+            )
+
+        root.after(0, show_error)
+
+
+def start_search():
+    domain = domain_entry.get().strip().lower()
