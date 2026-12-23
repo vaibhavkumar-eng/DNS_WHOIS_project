@@ -284,3 +284,14 @@ def start_search():
 
     status_label.config(
         text="SEARCHING | Retrieving DNS and WHOIS data...",
+        fg=ACCENT
+    )
+
+    dns_output.delete("1.0", tk.END)
+    whois_output.delete("1.0", tk.END)
+
+    threading.Thread(
+        target=display_results,
+        args=(domain,),
+        daemon=True
+    ).start()
