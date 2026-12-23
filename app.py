@@ -163,3 +163,14 @@ def export_report():
     file_path = filedialog.asksaveasfilename(
         defaultextension=".txt",
         filetypes=[("Text Files", "*.txt")],
+        initialfile="domain_report.txt"
+    )
+
+    if not file_path:
+        return
+
+    try:
+        with open(file_path, "w", encoding="utf-8") as file:
+            file.write("DOMAIN INTELLIGENCE REPORT\n")
+            file.write("=" * 50 + "\n")
+            file.write(f"Generated: {datetime.now()}\n\n")
