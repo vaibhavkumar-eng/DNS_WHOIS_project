@@ -64,3 +64,14 @@ tk.Label(
     font=("Segoe UI", 11),
     fg=MUTED,
     bg=BG
+).pack(anchor="w", pady=5)
+
+search_frame = tk.Frame(root, bg=PANEL, padx=20, pady=20)
+search_frame.pack(fill="x", padx=30, pady=15)
+
+tk.Label(
+    search_frame,
+    text="ENTER DOMAIN NAME",
+    font=("Segoe UI", 10, "bold"),
+    fg=TEXT,
+    bg=PANEL
