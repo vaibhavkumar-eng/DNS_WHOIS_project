@@ -20,3 +20,14 @@ root.configure(bg=BG)
 
 style = ttk.Style()
 style.theme_use("clam")
+
+style.configure(
+    "TButton",
+    font=("Segoe UI", 11, "bold"),
+    padding=10
+)
+
+style.configure(
+    "TNotebook",
+    background=BG,
+    borderwidth=0
