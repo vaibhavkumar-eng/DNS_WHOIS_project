@@ -31,3 +31,14 @@ style.configure(
     "TNotebook",
     background=BG,
     borderwidth=0
+)
+
+style.configure(
+    "TNotebook.Tab",
+    background=PANEL,
+    foreground=TEXT,
+    padding=[20, 10],
+    font=("Segoe UI", 10, "bold")
+)
+
+style.map(
