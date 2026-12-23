@@ -53,3 +53,12 @@ if __name__ == "__main__":
 
     for record_type, values in dns_records.items():
         print(f"\n{record_type} Records:")
+        for value in values:
+            print(value)
+
+    print("\n========== WHOIS INFORMATION ==========")
+
+    whois_data = get_whois_info(domain)
+
+    for key, value in whois_data.items():
+        print(f"\n{key}: {value}")
