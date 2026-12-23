@@ -229,3 +229,14 @@ def display_results(domain):
 
             for key, value in whois_data.items():
                 whois_output.insert(tk.END, f"{key}:\n")
+                whois_output.insert(tk.END, f"  {value}\n\n")
+
+            status_label.config(
+                text=f"COMPLETED | Results retrieved for {domain}",
+                fg="#4ade80"
+            )
+
+            search_button.config(
+                state="normal",
+                text="SEARCH DOMAIN"
+            )
