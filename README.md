@@ -46,3 +46,15 @@ The application provides a graphical user interface and allows users to export c
 
 ## Project Structure
 
+DNS_WHOIS_Gathering_Tool/
+│
+├── main.py
+├── app.py
+├── requirements.txt
+├── README.md
+└── venv/
+
+## Usage
+
+1. Launch the application.
+2. Enter a domain name.
