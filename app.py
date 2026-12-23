@@ -207,3 +207,14 @@ def display_results(domain):
             dns_output.insert(tk.END, "-" * 35 + "\n")
 
             for ip in ips:
+                dns_output.insert(tk.END, f"  {ip}\n")
+
+            for record_type, values in dns_records.items():
+                dns_output.insert(
+                    tk.END,
+                    f"\n{record_type} RECORDS\n"
+                )
+
+                dns_output.insert(tk.END, "-" * 35 + "\n")
+
+                for value in values:
