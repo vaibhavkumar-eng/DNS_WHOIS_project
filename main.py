@@ -31,3 +31,14 @@ def get_whois_info(domain):
         return {
             "Domain": data.domain_name,
             "Registrar": data.registrar,
+            "Creation Date": data.creation_date,
+            "Expiration Date": data.expiration_date,
+            "Name Servers": data.name_servers,
+            "Organization": data.org,
+            "Country": data.country
+        }
+
+    except Exception as error:
+        return {"Error": str(error)}
+
+
