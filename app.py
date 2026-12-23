@@ -306,3 +306,14 @@ export_button = ttk.Button(
 export_button.pack(side="right", padx=(10, 0))
 
 search_button = ttk.Button(
+    input_row,
+    text="SEARCH DOMAIN",
+    command=start_search
+)
+
+search_button.pack(side="right")
+
+footer = tk.Label(
+    root,
+    text="DOMAIN INTELLIGENCE TOOL | Educational & Authorized Use Only",
+    font=("Segoe UI", 9),
