@@ -20,3 +20,14 @@ def get_dns_records(domain):
 def get_ip_address(domain):
     try:
         return socket.gethostbyname_ex(domain)[2]
+    except socket.gaierror:
+        return ["IP address not found"]
+
+
+def get_whois_info(domain):
+    try:
+        data = whois.whois(domain)
+
+        return {
+            "Domain": data.domain_name,
+            "Registrar": data.registrar,
