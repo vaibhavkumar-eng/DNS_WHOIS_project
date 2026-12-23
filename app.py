@@ -185,3 +185,14 @@ def export_report():
             "Export Successful",
             "Your report has been saved successfully!"
         )
+
+    except OSError as error:
+        messagebox.showerror("Export Error", str(error))
+
+
+def display_results(domain):
+    try:
+        ips = get_ip_address(domain)
+        dns_records = get_dns_records(domain)
+        whois_data = get_whois_info(domain)
+
