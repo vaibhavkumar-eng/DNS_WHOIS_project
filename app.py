@@ -317,3 +317,14 @@ footer = tk.Label(
     root,
     text="DOMAIN INTELLIGENCE TOOL | Educational & Authorized Use Only",
     font=("Segoe UI", 9),
+    fg=MUTED,
+    bg=BG
+)
+
+footer.pack(pady=(0, 12))
+
+domain_entry.bind(
+    "<Return>",
+    lambda event: start_search()
+)
+
