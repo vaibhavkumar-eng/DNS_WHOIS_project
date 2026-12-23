@@ -295,3 +295,14 @@ def start_search():
         args=(domain,),
         daemon=True
     ).start()
+
+
+export_button = ttk.Button(
+    input_row,
+    text="EXPORT REPORT",
+    command=export_report
+)
+
+export_button.pack(side="right", padx=(10, 0))
+
+search_button = ttk.Button(
