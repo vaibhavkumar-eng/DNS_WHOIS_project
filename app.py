@@ -328,3 +328,4 @@ domain_entry.bind(
     lambda event: start_search()
 )
 
+root.mainloop()
