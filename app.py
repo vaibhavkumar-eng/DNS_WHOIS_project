@@ -97,3 +97,14 @@ domain_entry.pack(
     ipady=12,
     padx=(0, 12)
 )
+
+result_frame = tk.Frame(root, bg=PANEL, padx=15, pady=15)
+result_frame.pack(fill="both", expand=True, padx=30, pady=10)
+
+notebook = ttk.Notebook(result_frame)
+notebook.pack(fill="both", expand=True)
+
+dns_tab = tk.Frame(notebook, bg=PANEL)
+whois_tab = tk.Frame(notebook, bg=PANEL)
+
+notebook.add(dns_tab, text="DNS INFORMATION")
