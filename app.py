@@ -130,3 +130,14 @@ whois_output = scrolledtext.ScrolledText(
     bg="#111827",
     fg="#d1fae5",
     insertbackground="white",
+    relief="flat",
+    wrap="word",
+    padx=15,
+    pady=15
+)
+
+whois_output.pack(fill="both", expand=True, padx=10, pady=10)
+
+status_label = tk.Label(
+    root,
+    text="READY | Enter a domain to begin",
