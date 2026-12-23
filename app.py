@@ -86,3 +86,14 @@ domain_entry = tk.Entry(
     bg="#263247",
     fg="white",
     insertbackground="white",
+    relief="flat",
+    bd=0
+)
+
+domain_entry.pack(
+    side="left",
+    fill="x",
+    expand=True,
+    ipady=12,
+    padx=(0, 12)
+)
