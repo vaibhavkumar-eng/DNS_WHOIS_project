@@ -119,3 +119,14 @@ dns_output = scrolledtext.ScrolledText(
     relief="flat",
     wrap="word",
     padx=15,
+    pady=15
+)
+
+dns_output.pack(fill="both", expand=True, padx=10, pady=10)
+
+whois_output = scrolledtext.ScrolledText(
+    whois_tab,
+    font=("Consolas", 11),
+    bg="#111827",
+    fg="#d1fae5",
+    insertbackground="white",
