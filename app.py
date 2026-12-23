@@ -196,3 +196,14 @@ def display_results(domain):
         dns_records = get_dns_records(domain)
         whois_data = get_whois_info(domain)
 
+        def update_ui():
+            dns_output.delete("1.0", tk.END)
+            whois_output.delete("1.0", tk.END)
+
+            dns_output.insert(tk.END, f"DOMAIN: {domain}\n")
+            dns_output.insert(tk.END, "=" * 55 + "\n\n")
+
+            dns_output.insert(tk.END, "IP ADDRESSES\n")
+            dns_output.insert(tk.END, "-" * 35 + "\n")
+
+            for ip in ips:
