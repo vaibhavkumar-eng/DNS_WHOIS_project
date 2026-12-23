@@ -218,3 +218,14 @@ def display_results(domain):
                 dns_output.insert(tk.END, "-" * 35 + "\n")
 
                 for value in values:
+                    dns_output.insert(tk.END, f"  {value}\n")
+
+            whois_output.insert(
+                tk.END,
+                f"WHOIS INFORMATION: {domain}\n"
+            )
+
+            whois_output.insert(tk.END, "=" * 55 + "\n\n")
+
+            for key, value in whois_data.items():
+                whois_output.insert(tk.END, f"{key}:\n")
