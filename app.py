@@ -53,3 +53,14 @@ header.pack(fill="x", padx=30, pady=(25, 10))
 tk.Label(
     header,
     text="DOMAIN INTELLIGENCE",
+    font=("Segoe UI", 25, "bold"),
+    fg=ACCENT,
+    bg=BG
+).pack(anchor="w")
+
+tk.Label(
+    header,
+    text="DNS & WHOIS Information Gathering System",
+    font=("Segoe UI", 11),
+    fg=MUTED,
+    bg=BG
