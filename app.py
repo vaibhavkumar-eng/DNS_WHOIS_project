@@ -108,3 +108,14 @@ dns_tab = tk.Frame(notebook, bg=PANEL)
 whois_tab = tk.Frame(notebook, bg=PANEL)
 
 notebook.add(dns_tab, text="DNS INFORMATION")
+notebook.add(whois_tab, text="WHOIS INFORMATION")
+
+dns_output = scrolledtext.ScrolledText(
+    dns_tab,
+    font=("Consolas", 11),
+    bg="#111827",
+    fg="#d1fae5",
+    insertbackground="white",
+    relief="flat",
+    wrap="word",
+    padx=15,
