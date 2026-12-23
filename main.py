@@ -42,3 +42,14 @@ def get_whois_info(domain):
         return {"Error": str(error)}
 
 
+if __name__ == "__main__":
+    domain = input("Enter domain name: ").strip()
+
+    print("\n========== DNS LOOKUP RESULTS ==========")
+    print("\nIP Addresses:")
+    print(get_ip_address(domain))
+
+    dns_records = get_dns_records(domain)
+
+    for record_type, values in dns_records.items():
+        print(f"\n{record_type} Records:")
