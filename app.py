@@ -152,3 +152,14 @@ status_label.pack(anchor="w", padx=35, pady=(5, 20))
 def export_report():
     dns_data = dns_output.get("1.0", tk.END).strip()
     whois_data = whois_output.get("1.0", tk.END).strip()
+
+    if not dns_data and not whois_data:
+        messagebox.showwarning(
+            "No Results",
+            "Perform a domain search before exporting."
+        )
+        return
+
+    file_path = filedialog.asksaveasfilename(
+        defaultextension=".txt",
+        filetypes=[("Text Files", "*.txt")],
