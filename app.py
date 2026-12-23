@@ -240,3 +240,14 @@ def display_results(domain):
                 state="normal",
                 text="SEARCH DOMAIN"
             )
+
+        root.after(0, update_ui)
+
+    except Exception as error:
+        def show_error():
+            messagebox.showerror("Search Error", str(error))
+
+            status_label.config(
+                text="ERROR | Search failed",
+                fg="#f87171"
+            )
