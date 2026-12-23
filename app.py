@@ -273,3 +273,14 @@ def start_search():
     if " " in domain or "://" in domain or "/" in domain:
         messagebox.showwarning(
             "Invalid Input",
+            "Enter a domain such as google.com without a URL or spaces."
+        )
+        return
+
+    search_button.config(
+        state="disabled",
+        text="SEARCHING..."
+    )
+
+    status_label.config(
+        text="SEARCHING | Retrieving DNS and WHOIS data...",
